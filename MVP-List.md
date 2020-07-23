@@ -2,9 +2,9 @@
 
 Minicram, a Quizlet Clone, is an education app that allows users to create or find flashcards sets on any subject and use them for learning/memorization. 
 
-## 1. Hosting on Heroku (06/27/2020)
+## 1. Hosting on Heroku (07/27/2020)
 
-## 2. New account creation, login, and guest/demo login (06/29/2020, 2 days)
+## 2. New account creation, login, and guest/demo login (07/29/2020, 2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (browse sets)
