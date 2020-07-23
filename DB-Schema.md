@@ -1,0 +1,61 @@
+## Users:
+column name | data type | details
+---|---|---
+id | integer | not null, pk
+username | string | not null, unique
+email | string | not null
+session token | string | 
+password digest | string |
+* index on username
+* index on email
+
+## Cards:
+column name | data type | details
+---|---|---
+id | integer | not null, pk
+question_text | string | not null
+set_id | integer | not null, fk
+
+## Tags:
+column name | data type | details
+---|---|---
+id | integer | not null, pk
+tag | string | not null
+set_id | integer | not null, fk
+card_id | integer | not null, fk
+* index on tag
+
+## Answers:
+column name | data type | details
+---|---|---
+id | integer | not null, pk
+answer_text | string | not null
+correct_answer | boolean | not null 
+card_id | integer | not null, fk
+
+## Images:
+column name | data type | details
+---|---|---
+id | integer | not null, pk
+file_name | string |
+file_path | string |
+card_id | integer | not null, fk
+answer_id | integer | not null, fk
+
+## Sets: 
+column name | data type | details
+---|---|---
+id | integer | not null, pk
+title | string | not null
+* index on title
+
+## User Set Table:
+_(keeps track of user's performance w/ each set)_
+column name | data type | details
+---|---|---
+id | integer | not null, pk
+set_id | integer | not null, fk
+user_id | integer | not null, fk
+card_id | integer | not null, fk
+attempted | boolean | not null
+correct | boolean | 
