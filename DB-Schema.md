@@ -15,6 +15,8 @@ column name | data type | details
 id | integer | not null, pk
 question_text | string | not null
 set_id | integer | not null, fk
+* association with answers
+* needs to have destroy dependents for answers
 
 ## Tags:
 column name | data type | details
@@ -48,6 +50,8 @@ column name | data type | details
 id | integer | not null, pk
 title | string | not null
 * index on title
+* association with cards
+* needs to have destroy dependents on cards
 
 ## User Set Table:
 _(keeps track of user's performance w/ each set)_
