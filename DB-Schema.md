@@ -4,8 +4,9 @@ column name | data type | details
 id | integer | not null, pk
 username | string | not null, unique
 email | string | not null
-session token | string | 
-password digest | string |
+birthday | date | not null
+session token | string | not null
+password digest | string | not null
 * index on username
 * index on email
 
