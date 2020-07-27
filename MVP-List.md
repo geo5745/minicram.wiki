@@ -18,17 +18,17 @@ Minicram, a Quizlet Clone, is an education app that allows users to create or fi
 ## 4. Flashcard Mode (08/02/2020, 1 day)
 * Card shows the definition (question)
 * On click card shows the term (answer)
+* Format to print
 
 ## 5. Multiple Choice Mode (08/04/2020, 2 days)
 * Each definition (question) side offers several options of what the term (answer) side can be.
 * The user clicks the answer and gets immediate feedback (right/wrong)
 * The app keeps track of how many cards the user got right or wrong and will send the user back to the ones they need to try again.
+* Format to print
 
 ## 6. Search / Browse Sets (08/05/2020, 1 day)
 * Users can search for sets by subject or category
 * Users can browse for sets from a side panel menu
 
 ## 7. Production README (08/06/2020, 0.5 days)
-
-## 8. Bonus: Format a set to print (CSS print styling) (08/06/2020, 0.5 days)
 
