@@ -45,17 +45,6 @@ card_id | integer | not null, fk
 created_at | datetime | not null
 updated_at | datetime | not null
 
-## Images:
-column_name | data_type | details
----|---|---
-id | integer | not null, pk
-file_name | string |
-file_path | string |
-card_id | integer | not null, fk
-answer_id | integer | not null, fk
-created_at | datetime | not null
-updated_at | datetime | not null
-
 ## Sets: 
 column_name | data_type | details
 ---|---|---
