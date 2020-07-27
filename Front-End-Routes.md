@@ -6,7 +6,7 @@ Components are organized as follows:
   * App
   * NavBar
   * (main component goes here)
-The routes, defined in App, will render components below NavBar and Footer.
+The routes, defined in App, will render components below NavBar.
 
 * /
   * Splash
