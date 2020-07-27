@@ -1,41 +1,43 @@
 {
-  card: {
-      id: 1
-      question_text: "Which story best fits the equation 144 ÷12=12?"
-      answer_text: "144 students need to be divided into groups of 12, how many students are in each group?"
-      question_image_url: null
-      answer_image_url: null
-      set_id: 1
-      card_num: 1
-  }
-  answers: {
-      answer1: {
+  entities: {
+      card: {
           id: 1
-          card_id: 1 
-          text: "There are 12 groups and then 12 students join each group, how many students are there altogether?"
-          right_answer: false
-          image_url: null
-      },
-      answer2: {
-          id: 2
-          card_id: 1 
-          text: "12 students are to be divided into groups of 12, how many students are in each group?"
-          right_answer: false
-          image_url: null
-      },
-      answer3: {
-          id: 3
-          card_id: 1 
-          text: "144 students need to be divided into groups of 12, how many students are in each group?"
-          right_answer: true
-          image_url: null
-      },
-      answer4: {
-          id: 4
-          card_id: 1 
-          text: "There are 144 students and then 12 leave, how many students are left?"
-          right_answer: false
-          image_url: null
+          question_text: "Which story best fits the equation 144 ÷12=12?"
+          answer_text: "144 students need to be divided into groups of 12, how many students are in each group?"
+          question_image_url: null
+          answer_image_url: null
+          set_id: 1
+          card_num: 1
+      }
+      answers: {
+          answer1: {
+              id: 1
+              card_id: 1 
+              text: "There are 12 groups and then 12 students join each group, how many students are there altogether?"
+              right_answer: false
+              image_url: null
+          },
+          answer2: {
+              id: 2
+              card_id: 1 
+              text: "12 students are to be divided into groups of 12, how many students are in each group?"
+              right_answer: false
+              image_url: null
+          },
+          answer3: {
+              id: 3
+              card_id: 1 
+              text: "144 students need to be divided into groups of 12, how many students are in each group?"
+              right_answer: true
+              image_url: null
+          },
+          answer4: {
+              id: 4
+              card_id: 1 
+              text: "There are 144 students and then 12 leave, how many students are left?"
+              right_answer: false
+              image_url: null
+          }
       }
   }
   ui: {
