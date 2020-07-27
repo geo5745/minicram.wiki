@@ -28,11 +28,12 @@ column_name | data_type | details
 ---|---|---
 id | integer | not null, pk
 label | string | not null
-set_id | integer | not null, fk
-card_id | integer | not null, fk
+taggable_id | integer | not null, fk
+taggable_type | string | not null
 created_at | datetime | not null
 updated_at | datetime | not null
 * index on tag
+* polymorphic association
 
 ## Answers:
 column_name | data_type | details
