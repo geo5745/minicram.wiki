@@ -27,7 +27,7 @@ updated_at | datetime | not null
 column_name | data_type | details
 ---|---|---
 id | integer | not null, pk
-tag | string | not null
+label | string | not null
 set_id | integer | not null, fk
 card_id | integer | not null, fk
 created_at | datetime | not null
