@@ -22,12 +22,12 @@ GET / StaticPagesController#root
 * GET /api/sets/:set_id/cards/:id - return a card
 * POST /api/sets/:set_id/cards - create a card
 * PATCH /api/sets/:set_id/cards/:id - edit a card
-* DELETE /api/sets/:set_id/cards/:id - delete a card 
+* DELETE /api/cards/:id - delete a card 
 
 
 ## answers
 * GET /api/sets/:set_id/cards/:card_id/answers/:id - return an answer
 * POST /api/sets/:set_id/cards/:card_id/answers - create an answer
 * PATCH /api/sets/:set_id/cards/:card_id/answers/:id - edit an answer
-* DELETE /api/sets/:set_id/cards/:card_id/answers/:id - delete an answer
+* DELETE /api/answers/:id - delete an answer
 
