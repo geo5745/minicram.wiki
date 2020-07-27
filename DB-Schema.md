@@ -1,19 +1,19 @@
 ## Users:
-column name | data type | details
+column_name | data_type | details
 ---|---|---
 id | integer | not null, pk
 username | string | not null, unique
 email | string | not null
 birthday | date | not null
-session token | string | not null
-password digest | string | not null
+session_token | string | not null
+password_digest | string | not null
 created_at | datetime | not null
 updated_at | datetime | not null
 * index on username
 * index on email
 
 ## Cards:
-column name | data type | details
+column_name | data_type | details
 ---|---|---
 id | integer | not null, pk
 question_text | string | not null
@@ -24,7 +24,7 @@ updated_at | datetime | not null
 * needs to have destroy dependents for answers
 
 ## Tags:
-column name | data type | details
+column_name | data_type | details
 ---|---|---
 id | integer | not null, pk
 tag | string | not null
@@ -35,7 +35,7 @@ updated_at | datetime | not null
 * index on tag
 
 ## Answers:
-column name | data type | details
+column_name | data_type | details
 ---|---|---
 id | integer | not null, pk
 answer_text | string | not null
@@ -45,7 +45,7 @@ created_at | datetime | not null
 updated_at | datetime | not null
 
 ## Images:
-column name | data type | details
+column_name | data_type | details
 ---|---|---
 id | integer | not null, pk
 file_name | string |
@@ -56,7 +56,7 @@ created_at | datetime | not null
 updated_at | datetime | not null
 
 ## Sets: 
-column name | data type | details
+column_name | data_type | details
 ---|---|---
 id | integer | not null, pk
 title | string | not null
@@ -69,7 +69,7 @@ updated_at | datetime | not null
 
 ## User Set Table:
 _(keeps track of user's performance w/ each set)_
-column name | data type | details
+column_name | data_type | details
 ---|---|---
 id | integer | not null, pk
 set_id | integer | not null, fk
