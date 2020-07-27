@@ -20,13 +20,26 @@ The routes, defined in App, will render components below NavBar.
   * SetItem
 
 * /sets/:setID
-  * CardIndex
+  * CardDetailComponent
 
 * /users/:userId
   * ProfileComponent
   * SetIndex
 
-* /set/new
+* /sets/new
   * SetForm
-* /set/:setId/edit
+
+* /sets/:setId/edit
   * SetForm
+
+* /cards/:cardId/new
+  * NewCardForm
+
+* /cards/:cardId/edit
+  * CardEditForm
+
+* /answer/:answerId/new
+  * NewAnswerForm
+
+* /answer/:answerId/edit
+  * AnswerEditForm
