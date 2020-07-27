@@ -1,6 +1,7 @@
 {
   entities: {
-      card: {
+      cards: {
+          1 : {
           id: 1
           question_text: "Which story best fits the equation 144 ÷12=12?"
           answer_text: "144 students need to be divided into groups of 12, how many students are in each group?"
@@ -8,6 +9,7 @@
           answer_image_url: null
           set_id: 1
           card_num: 1
+          }
       }
       answers: {
           answer1: {
@@ -38,6 +40,18 @@
               right_answer: false
               image_url: null
           }
+      }
+      sets: {
+         id: 1
+         tags {1: "math", 2: "algebra"}
+      }
+  }
+  users: { 
+      1: {
+      id: 1
+      username: user1
+      email: user@gmail.com
+      session: 2sf84we02t3er84aaz
       }
   }
   ui: {
