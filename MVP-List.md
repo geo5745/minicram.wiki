@@ -7,7 +7,7 @@ Minicram, a Quizlet Clone, is an education app that allows users to create or fi
 ## 2. New account creation, login, and guest/demo login (07/29/2020, 2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (browse sets)
+* Users can't use certain features without logging in (create sets)
 
 ## 3. Create/Delete Sets (08/01/2020, 3 days)
 * Logged in users can create cards/sets
