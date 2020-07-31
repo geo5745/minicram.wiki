@@ -12,15 +12,32 @@ updated_at | datetime | not null
 * index on username
 * index on email
 
+## Sets: 
+column_name | data_type | details
+---|---|---
+id | integer | not null, pk
+title | string | 
+description | string | 
+user_id | integer | not null, fk
+created_at | datetime | not null
+updated_at | datetime | not null
+
+* index on title
+* user_id is the user who created the set
+* association with cards - has many
+* needs to have destroy dependents on cards
+
+
 ## Cards:
 column_name | data_type | details
 ---|---|---
 id | integer | not null, pk
-question_text | string | not null
+term | string | 
+definition | string |
 set_id | integer | not null, fk
 created_at | datetime | not null
 updated_at | datetime | not null
-* association with answers
+* belongs to sets
 * needs to have destroy dependents for answers
 
 ## Tags:
@@ -34,27 +51,6 @@ created_at | datetime | not null
 updated_at | datetime | not null
 * index on tag
 * polymorphic association
-
-## Answers:
-column_name | data_type | details
----|---|---
-id | integer | not null, pk
-answer_text | string | not null
-correct_answer | boolean | not null 
-card_id | integer | not null, fk
-created_at | datetime | not null
-updated_at | datetime | not null
-
-## Sets: 
-column_name | data_type | details
----|---|---
-id | integer | not null, pk
-title | string | not null
-created_at | datetime | not null
-updated_at | datetime | not null
-* index on title
-* association with cards
-* needs to have destroy dependents on cards
 
 
 ## User Set Table:
