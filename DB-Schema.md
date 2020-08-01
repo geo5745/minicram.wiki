@@ -23,6 +23,7 @@ created_at | datetime | not null
 updated_at | datetime | not null
 
 * index on title
+* index on user_id
 * user_id is the user who created the set
 * association with cards - has many
 * needs to have destroy dependents on cards
